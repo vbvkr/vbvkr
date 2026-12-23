@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Vaibhav Kumar 👋
 
-<!--
-**vbvkr/vbvkr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a B.Tech Information Technology student interested in software development, machine learning, and AI research. I enjoy building practical applications and exploring intelligent systems.
 
-Here are some ideas to get you started:
+### Tools & Technologies
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p>
+  <img src="https://img.shields.io/badge/Python-20232a?style=flat-square&logo=python" />
+  <img src="https://img.shields.io/badge/Java-20232a?style=flat-square&logo=openjdk" />
+  <img src="https://img.shields.io/badge/C-20232a?style=flat-square&logo=c" />
+  <img src="https://img.shields.io/badge/SQL-20232a?style=flat-square&logo=postgresql" />
+  <img src="https://img.shields.io/badge/JavaScript-20232a?style=flat-square&logo=javascript" />
+  <img src="https://img.shields.io/badge/TypeScript-20232a?style=flat-square&logo=typescript" />
+  <img src="https://img.shields.io/badge/React-20232a?style=flat-square&logo=react" />
+  <img src="https://img.shields.io/badge/Next.js-20232a?style=flat-square&logo=nextdotjs" />
+  <img src="https://img.shields.io/badge/FastAPI-20232a?style=flat-square&logo=fastapi" />
+  <img src="https://img.shields.io/badge/PyTorch-20232a?style=flat-square&logo=pytorch" />
+  <img src="https://img.shields.io/badge/scikit--learn-20232a?style=flat-square&logo=scikitlearn" />
+  <img src="https://img.shields.io/badge/PostgreSQL-20232a?style=flat-square&logo=postgresql" />
+  <img src="https://img.shields.io/badge/Git-20232a?style=flat-square&logo=git" />
+</p>
+
+### Find me
+
+[LinkedIn](YOUR-LINKEDIN-URL) · [Codeforces](YOUR-CODEFORCES-URL) · [LeetCode](YOUR-LEETCODE-URL)

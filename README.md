@@ -1,7 +1,6 @@
 <p align="center">
   <img src="./banner.svg" width="100%" alt="Vaibhav Kumar Banner"/>
 </p>
-
 <br/>
 # Hi, I'm Vaibhav Kumar
 
@@ -25,5 +24,4 @@ I'm a B.Tech Information Technology student interested in software development, 
 </p>
 
 ### Find me
-
 [LinkedIn](https://www.linkedin.com/in/vaibhav-kumar-b8817038a/) 

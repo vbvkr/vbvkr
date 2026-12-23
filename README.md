@@ -17,7 +17,6 @@ I'm a B.Tech Information Technology student interested in software development, 
   <img src="https://img.shields.io/badge/PyTorch-20232a?style=flat-square&logo=pytorch" />
   <img src="https://img.shields.io/badge/scikit--learn-20232a?style=flat-square&logo=scikitlearn" />
   <img src="https://img.shields.io/badge/PostgreSQL-20232a?style=flat-square&logo=postgresql" />
-  <img src="https://img.shields.io/badge/Git-20232a?style=flat-square&logo=git" />
 </p>
 
 ### Find me

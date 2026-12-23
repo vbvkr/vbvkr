@@ -1,3 +1,8 @@
+<p align="center">
+  <img src="./banner.svg" width="100%" alt="Vaibhav Kumar Banner"/>
+</p>
+
+<br/>
 # Hi, I'm Vaibhav Kumar
 
 I'm a B.Tech Information Technology student interested in software development, machine learning, and AI research. I enjoy building practical applications and exploring intelligent systems.

@@ -22,4 +22,4 @@ I'm a B.Tech Information Technology student interested in software development, 
 
 ### Find me
 
-[LinkedIn](YOUR-LINKEDIN-URL) · [Codeforces](YOUR-CODEFORCES-URL) · [LeetCode](YOUR-LEETCODE-URL)
+[LinkedIn](https://www.linkedin.com/in/vaibhav-kumar-b8817038a/) 

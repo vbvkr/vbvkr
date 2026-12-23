@@ -1,4 +1,4 @@
-# Hi, I'm Vaibhav Kumar 👋
+# Hi, I'm Vaibhav Kumar
 
 I'm a B.Tech Information Technology student interested in software development, machine learning, and AI research. I enjoy building practical applications and exploring intelligent systems.
 

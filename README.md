@@ -6,7 +6,7 @@ Hi, I'm Vaibhav Kumar
 
 I'm a B.Tech Information Technology student interested in software development, machine learning, and AI research. I enjoy building practical applications and exploring intelligent systems.
 
-### Tools & Technologies
+Tools & Technologies
 
 <p>
   <img src="https://img.shields.io/badge/Python-20232a?style=flat-square&logo=python" />
@@ -22,6 +22,6 @@ I'm a B.Tech Information Technology student interested in software development, 
   <img src="https://img.shields.io/badge/scikit--learn-20232a?style=flat-square&logo=scikitlearn" />
   <img src="https://img.shields.io/badge/PostgreSQL-20232a?style=flat-square&logo=postgresql" />
 </p>
-### Contact
+Contact
 
 [LinkedIn](https://www.linkedin.com/in/vaibhav-kumar-b8817038a/) · [Email](mailto:kumarvaibhav3011@gmail.com)

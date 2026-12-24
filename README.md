@@ -22,6 +22,6 @@ I'm a B.Tech Information Technology student interested in software development, 
   <img src="https://img.shields.io/badge/scikit--learn-20232a?style=flat-square&logo=scikitlearn" />
   <img src="https://img.shields.io/badge/PostgreSQL-20232a?style=flat-square&logo=postgresql" />
 </p>
+### Contact
 
-### Find me
-[LinkedIn](https://www.linkedin.com/in/vaibhav-kumar-b8817038a/) 
+[LinkedIn](https://www.linkedin.com/in/vaibhav-kumar-b8817038a/) · [Email](mailto:kumarvaibhav3011@gmail.com)
